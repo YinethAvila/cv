@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hoja de Vida – Yineth Avila</title>
+  <meta name="description" content="Hoja de vida profesional de Yineth Avila." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* ====== PALETA DE COLORES ====== */
+    :root{
+      --bg: #f7f7f8;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --brand: #2563eb;
+      --line: #e5e7eb;
+      --navy: #0a2540;     /* Azul marino fuerte */
+      --navy-light: #1e3a5f; /* Azul marino claro para la columna izquierda */
+    }
+
+    body{
+      margin: 0;
+      font-family: "Inter", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    img{ max-width: 100%; display: block; }
+
+    /* Layout */
+    .container{
+      max-width: 1100px;
+      margin: 24px auto;
+      padding: 0 16px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+    @media(min-width: 900px){
+      .container{ grid-template-columns: 320px 1fr;}
+    }
+
+   /* Tarjetas */
+    .card{
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 20px;
+    }
+
+    /* Columna izquierda con fondo azul marino claro */
+    aside.card{
+      background: var(--navy-light);
+      color: #ffffff;
+    }
+    aside.card .profile p{ color: #e0e0e0; }
+    aside.card .name{ color: #fff; }
+    aside.card .role{ color: #d1d5db; }
+
+    .profile{ text-align: center; }
+    .avatar{
+      width: 140px; height: 140px;
+      margin: 0 auto;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 2px solid #ffffff;
+    }
+
+    /* ====== SECCIONES ====== */
+    .section + .section{ margin-top: 18px; }
+    .section h2{
+      font-size: 1rem;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 10px;
+    }
+    .item{
+      border-top: 1px dashed var(--line);
+      padding: 10px 0;
+    }
+    .item:first-child{ border-top: 0; }
+    .title{ font-weight: 700; }
+    .meta{ color: var(--muted); font-size: 0.9rem; }
+
+    /* ====== CONTACTO EN AZUL MARINO FUERTE ====== */
+    .contact-section{
+      background: var(--navy);
+      color: #ffffff;
+      padding: 15px;
+      border-radius: 10px;
+      margin-top: 15px;
+      font-size: 0.95rem;
+    }
+    .contact-section a{ color: #60a5fa; text-decoration: none; }
+
+    /* ====== BOTÓN PDF ====== */
+    .pdf-btn{
+      text-align: center;
+      margin: 10px;
+    }
+    .pdf-btn button{
+      margin: 4px;
+      padding: 8px 14px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--card);
+      cursor: pointer;
+    }
+    .pdf-btn button:hover{
+      background: var(--brand);
+      color: #fff;
+    }
+
+    footer{ text-align: center; margin: 20px; color: var(--muted); font-size: 0.9rem; }
+
+    /* ====== MODO IMPRESIÓN ====== */
+    @media print {
+      .pdf-btn, footer{ display: none; }
+      body{ background: white; }
+      .card{ border: none; }
+      aside.card{ background: white; color: black; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Botón de PDF -->
+  <div class="pdf-btn">
+    <button onclick="window.print()">📄 Descargar PDF</button>
+  </div>
+
+  <!-- Contenido principal -->
+  <main class="container">
+    <!-- Columna izquierda -->
+    <aside class="card">
+      <div class="profile">
+        <div class="avatar">
+          <!-- Ajusta la ruta de la foto -->
+          <img src="img/Yineth.jpeg" alt="Foto de Yineth Avila">
+        </div>
+        <h1 class="name">Yineth Avila</h1>
+        <p class="role">Estudiante Universitario de Ingeniería de Sistemas</p>
+        <p class="about">Mujer integra, con excelentes habilidades blandas, puntual, responsable, amable y comprometida con mis deberes.</p>
+      </div>
+
+      <!-- Contacto en azul marino fuerte -->
+      <div class="contact-section">
+        <div><strong>Ciudad:</strong> Santa Marta - Colombia</div>
+        <div><strong>Tel:</strong> 3113087256</div>
+        <div><strong>Email:</strong> <a href="mailto:yinethavila1995@gmail.com">yinethavila1995@gmail.com</a></div>
+        <div><strong>GitHub:</strong> <a href="https://github.com/YinethAvila" target="_blank">YinethAvila</a></div>
+      </div>
+    </aside> 
+
+    <!-- Columna derecha -->
+    <section class="card">
+      <div class="section">
+        <h2>Experiencia</h2>
+        <div class="item">
+          <div class="title">Administrador</div>
+          <div class="meta">Papelería las 3 esquinas · 2010–2011</div>
+          <p>Optimización y organización del espacio de almacenamiento y trabajo.</p>
+        </div>
+        <div class="item">
+          <div class="title">Área de Ventas</div>
+          <div class="meta">Almacén de Ropa Las Tres B · 2020–2021</div>
+          <p>Establecí buenas relaciones con clientes, logrando fidelización y mayores ventas.</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Educación</h2>
+        <div class="item">
+          <div class="title">Bachiller Técnico Profesional (énfasis Administración Microempresarial)</div>
+          <div class="meta">IED Bienvenido Rodríguez · 2007–2012</div>
+        </div>
+        <div class="item">
+          <div class="title">Técnico Profesional en Mantenimiento de Computadores y Redes</div>
+          <div class="meta">Fundación Universitaria UNITECNAR · 2016–2018</div>
+        </div>
+        <div class="item">
+          <div class="title">Ingeniería de Sistemas (En curso)</div>
+          <div class="meta">Universidad del Magdalena · 2021–Actual</div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Proyecto</h2>
+        <div class="item">
+          <div class="title">Diseño de Dashboards en Power BI</div>
+          <p>Proyecto universitario de manejo de bases de datos y visualización.</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Habilidades</h2>
+        <ul>
+          <li>Microsoft Word, Excel</li>
+          <li>Redacción y digitalización de documentos</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> Yineth Avila
+  </footer>
+
+  <script>
+    // Coloca el año actual automáticamente en el pie de página
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
